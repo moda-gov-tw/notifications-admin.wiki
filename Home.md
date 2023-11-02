@@ -1,1 +1,2 @@
-Welcome to the notifications-admin wiki!
+* [Setup](Setup.md)
+* [Localization](Localization.md)
