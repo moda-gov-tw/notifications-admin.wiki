@@ -1,2 +1,2 @@
-* [Setup](Setup.md)
-* [Localization](Localization.md)
+* [Setup](Setup)
+* [Localization](Localization)
